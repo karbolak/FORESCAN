@@ -1,0 +1,7 @@
+model,policy,auc_pr,early_recall,triggers_per_min,median_lead_to_onset_s
+Logistic Regression,Threshold,0.297,0.462,2.14,2.4
+Logistic Regression,Hysteresis,0.297,0.088,0.51,
+Logistic Regression,Budget-ranked,0.297,0.003,2.01,
+TCN,Threshold,0.18,0.347,1.25,2.2
+TCN,Hysteresis,0.18,0.103,0.13,
+TCN,Budget-ranked,0.18,0.003,2.01,

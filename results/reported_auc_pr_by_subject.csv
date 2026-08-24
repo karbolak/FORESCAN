@@ -1,0 +1,4 @@
+subject,reactive_baseline,logistic_regression,tcn
+sub-013,0.111,0.418,0.246
+sub-026,0.105,0.244,0.184
+sub-033,0.081,0.229,0.11
